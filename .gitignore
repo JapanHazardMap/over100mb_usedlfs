@@ -1,9 +1,13 @@
+# exampleOpenRepo/.gitignore
 # OS / IDE
 .DS_Store
 Thumbs.db
 Desktop.ini
 .vscode/
 .idea/
+node_modules/
+__pycache__/
+.venv/
 
 # Environment
 .env
@@ -12,6 +16,7 @@ Desktop.ini
 *.key
 
 # Temporary / Reports
+temporary/
 temp/
 tmp/
 cache/

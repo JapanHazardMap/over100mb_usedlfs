@@ -1,0 +1,61 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": true,
+    "excludeViewerData": true,
+    "excludeGitManagement": true
+  },
+  "history": [],
+  "history_limit": 10,
+  "over1GB": false,
+  "region_blocks": {
+    "hokkaido": ["01"],
+    "tohoku": ["02", "03", "04", "05", "06", "07"],
+    "kanto": ["08", "09", "10", "11", "12", "13", "14"],
+    "chubu": ["15", "16", "17", "18", "19", "20", "21", "22", "23", "24"],
+    "kansai": ["25", "26", "27", "28", "29", "30"],
+    "chugoku": ["31", "32", "33", "34", "35"],
+    "shikoku": ["36", "37", "38", "39"],
+    "kyushu": ["40", "41", "42", "43", "44", "45", "46", "47"]
+  },
+  "paths": {
+    "hokkaido": {
+      "relPath": "../over100mb_usedlfs_hokkaido",
+      "bytes": null
+    },
+    "tohoku": {
+      "relPath": "../over100mb_usedlfs_tohoku",
+      "bytes": null
+    },
+    "kanto": {
+      "relPath": "../over100mb_usedlfs_kanto",
+      "bytes": null
+    },
+    "chubu": {
+      "relPath": "../over100mb_usedlfs_chubu",
+      "bytes": null
+    },
+    "kansai": {
+      "relPath": "../over100mb_usedlfs_kansai",
+      "bytes": null
+    },
+    "chugoku": {
+      "relPath": "../over100mb_usedlfs_chugoku",
+      "bytes": null
+    },
+    "shikoku": {
+      "relPath": "../over100mb_usedlfs_shikoku",
+      "bytes": null
+    },
+    "kyushu": {
+      "relPath": "../over100mb_usedlfs_kyushu",
+      "bytes": null
+    }
+  },
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\over100mb_usedlfs\\paths.config.json"
+  }
+}
